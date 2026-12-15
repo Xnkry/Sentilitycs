@@ -1,0 +1,54 @@
+.root { -fx-font-family: "DejaVu Sans"; -fx-font-size: 14px; -fx-base: #ffffff; -fx-background: #f4f5f7; -fx-control-inner-background: #ffffff; -fx-text-fill: #25282d; -fx-accent: #525963; -fx-focus-color: #525963; -fx-faint-focus-color: transparent; }
+.root-shell { -fx-background-color: #f4f5f7; }
+.label { -fx-text-fill: #25282d; }
+.rail { -fx-padding: 34 18; -fx-background-color: #ffffff; -fx-border-color: transparent #e1e3e6 transparent transparent; }
+.brand { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25282d; }
+.nav-active { -fx-padding: 14 12; -fx-background-color: #edeef0; -fx-background-radius: 8; -fx-text-fill: #25282d; }
+.eyebrow { -fx-font-size: 12px; -fx-text-fill: #666c75; }
+.page-title { -fx-font-size: 30px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: #656b74; -fx-font-size: 13px; }
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; }
+.source-title { -fx-font-size: 14px; -fx-font-weight: bold; }
+.banner { -fx-padding: 18 22; -fx-background-color: linear-gradient(to right,#ffffff,#eceef1); -fx-background-radius: 12; -fx-border-color: #dcdfe4; -fx-border-radius: 12; }
+.imdb { -fx-background-color: #dedfe2; -fx-text-fill: #25282d; -fx-font-size: 21px; -fx-font-weight: bold; -fx-padding: 8 12; -fx-background-radius: 6; }
+.metric,.panel { -fx-background-color: #ffffff; -fx-border-color: #e0e3e7; -fx-background-radius: 12; -fx-border-radius: 12; -fx-padding: 20; }
+.metric-value { -fx-font-size: 27px; -fx-font-weight: bold; }
+.button { -fx-padding: 10 17; -fx-background-radius: 7; -fx-cursor: hand; }
+.primary { -fx-background-color: #363b43; -fx-text-fill: #ffffff; -fx-font-weight: bold; }
+.secondary { -fx-background-color: #f1f2f4; -fx-border-color: #d5d9df; -fx-border-radius: 7; -fx-text-fill: #343941; }
+.button:hover { -fx-opacity: 0.85; }
+.text-field,.combo-box { -fx-background-color: #ffffff; -fx-border-color: #d4d8de; -fx-border-radius: 7; -fx-background-radius: 7; -fx-padding: 7 10; }
+.text-field { -fx-prompt-text-fill: #777d86; }
+.scroll-pane,.scroll-pane > .viewport { -fx-background-color: transparent; }
+.progress-bar { -fx-pref-height: 9; -fx-min-height: 9; }
+.progress-bar .track { -fx-background-color: #e9ebee; -fx-background-radius: 5; }
+.progress-bar .bar { -fx-background-insets: 0; -fx-background-radius: 5; -fx-padding: 4; }
+.positive-bar .bar { -fx-background-color: #4e5661; }
+.mixed-bar .bar { -fx-background-color: #858d98; }
+.negative-bar .bar { -fx-background-color: #b9bec6; }
+.positive { -fx-text-fill: #343b45; }
+.mixed { -fx-text-fill: #858d98; }
+.negative { -fx-text-fill: #626975; }
+.table-view { -fx-background-color: transparent; -fx-border-color: #e0e3e7; -fx-border-radius: 6; }
+.table-view .column-header-background,.table-view .column-header,.table-view .filler { -fx-background-color: #f0f2f4; }
+.table-view .column-header { -fx-size: 38; -fx-border-width: 0; }
+.table-view .column-header .label { -fx-text-fill: #555d68; -fx-font-size: 12px; -fx-alignment: center-left; -fx-padding: 0 12; }
+.table-row-cell { -fx-background-color: #ffffff; -fx-border-color: transparent transparent #edeef1 transparent; }
+.table-row-cell:odd { -fx-background-color: #f8f9fa; }
+.table-row-cell:selected { -fx-background-color: #dce1e7; }
+.table-cell { -fx-border-width: 0; -fx-padding: 12; -fx-alignment: center-left; }
+.scroll-bar { -fx-background-color: #ffffff; }
+.scroll-bar .thumb { -fx-background-color: #b6bcc5; -fx-background-radius: 5; }
+
+.chart { -fx-padding: 8 0; }
+.chart-plot-background { -fx-background-color: #fafbfc; }
+.chart-vertical-grid-lines,.chart-horizontal-grid-lines { -fx-stroke: #e4e7eb; }
+.axis { -fx-tick-label-fill: #626975; -fx-font-size: 11px; }
+.chart-legend { -fx-background-color: transparent; }
+.default-color0.chart-bar,.default-color0.chart-pie { -fx-bar-fill: #535c69; -fx-pie-color: #535c69; }
+.default-color1.chart-pie { -fx-pie-color: #9099a5; }
+.default-color2.chart-pie { -fx-pie-color: #cbd0d7; }
+.default-color0.chart-series-line { -fx-stroke: #414a57; -fx-stroke-width: 2.5px; }
+.default-color0.chart-symbol { -fx-background-color: #737e8c; -fx-padding: 3px; -fx-background-radius: 4px; }
+.auth-card { -fx-background-color: white; -fx-padding: 36; -fx-background-radius: 16; -fx-border-color: #dfe3e8; -fx-border-radius: 16; }
+.error { -fx-text-fill: #8d3030; }
